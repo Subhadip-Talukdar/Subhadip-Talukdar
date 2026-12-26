@@ -15,7 +15,6 @@ Data Analyst with 1+ years of professional experience and 3+ years of freelancin
 - Python (`NumPy`, `Pandas`, `Plotly`, `Matplotlib`, `Seaborn`, `SciPy`)
 - Data Cleaning & Validation
 - Exploratory Data Analysis (EDA)
-- Statistical Analysis & Hypothesis Testing
 
 **BI & Reporting**
 - Tableau & Tableau Public
