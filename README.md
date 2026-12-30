@@ -1,7 +1,7 @@
 <h1 align="center">Subhadip Talukdar</h1>
 
 <p align="center">
-  <b>Data Analyst · SQL, Python · Power BI, Tableau, Looker Studio, Excel</b><br/>
+  <b>Data Analyst · SQL · Python · Power BI · Tableau · Looker Studio · Excel</b><br/>
   I turn raw operational data into clean, validated analytical layers and the dashboards people decide on.
 </p>
 
