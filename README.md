@@ -60,13 +60,22 @@ B.Tech – Computer Science and Engineering | **8.11 DGPA**
 ## Projects
 
 ### 📊 Data Analytics Portfolio Projects
-- **[Retail Store Analytics (MySQL)](https://github.com/Subhadip-Talukdar/Retail-Store-SQL):** End-to-end MySQL retail analytics project organized into 4 SQL scripts covering staging ingestion, deduplication, automated integrity/reconciliation tests, and channel/category revenue analysis across 23,040 clean transactions (2011–2014).
-- **[PhonePe Digital Payments Analytics (Python)](https://github.com/Subhadip-Talukdar/PhonePe-Digital-Payments-Analytics-Python):** End-to-end analysis of PhonePe Pulse data (2018 Q1–2026 Q2) across 36 states/UTs — cleaning, validation, interactive Plotly EDA, and merchant onboarding gap insights.
-- **[Pro Kabaddi League Analytics (Python)](https://github.com/Subhadip-Talukdar/Pro-Kabaddi-League-Analytics-Python):** Analysis of PKL Seasons 1–10 (2014–2024) covering data cleaning, validation tests, Plotly EDA, and statistical correlation proving defence wins matches.
+
+**SQL (MySQL)**
+- **[E-Commerce Business Analysis (MySQL)](https://github.com/Subhadip-Talukdar/Ecommerce-Business-SQL):** End-to-end MySQL analysis on the 9-table Olist Brazilian E-Commerce dataset (~100k orders, 2016–2018) covering staging ingestion, 11 data-cleaning fixes, automated integrity/reconciliation tests, cohort retention, RFM segmentation, and reusable views/stored procedures.
+- **[Retail Store Analytics (MySQL)](https://github.com/Subhadip-Talukdar/Retail-Store-SQL):** End-to-end MySQL retail analytics project organized into 4 SQL scripts covering staging ingestion, deduplication, automated integrity/reconciliation tests, window functions (`RANK`, `LAG`), RFM segmentation, and cohort analysis across 23,040 clean transactions (2011–2014).
+
+**Python (Pandas, Plotly & SciPy)**
+- **[PhonePe Digital Payments Analytics (Python)](https://github.com/Subhadip-Talukdar/PhonePe-Digital-Payments-Analytics-Python):** End-to-end analysis of PhonePe Pulse data (2018 Q1–2026 Q2) across 36 states/UTs — cleaning, validation, interactive Plotly EDA, `scipy.stats` hypothesis testing, and merchant onboarding gap insights.
+- **[Pro Kabaddi League Analytics (Python)](https://github.com/Subhadip-Talukdar/Pro-Kabaddi-League-Analytics-Python):** Analysis of PKL Seasons 1–10 (2014–2024) covering data cleaning, 5 validation tests, 7 statistical tests (Welch t-test, Binomial, Shapiro-Wilk, Chi-square, Pearson), Plotly EDA, and defence vs. attack correlation analysis.
+
+**Tableau**
+- **[QuickBasket Retail & Quick Commerce Analytics (Tableau)](https://github.com/Subhadip-Talukdar/QuickBasket-Analytics-Tableau):** Interactive Tableau dashboard tracking ₹18.7L net sales, 22.70% profit margin, 5,551 delivered orders, and hub-level on-time delivery performance.
 - **[COVID-19 Analytics Dashboard (Tableau)](https://github.com/Subhadip-Talukdar/Covid19-Analytics-Tableau):** Two-page interactive Tableau Public dashboard tracking global cases, deaths, recoveries, and active metrics across WHO regions using LOD (`FIXED`) expressions.
-- **[QuickBasket Retail & Quick Commerce Analytics (Tableau)](https://github.com/Subhadip-Talukdar/QuickBasket-Analytics-Tableau):** Interactive Tableau dashboard tracking sales, orders, and delivery performance.
-- **[Employee Attendance Analytics (Excel & Looker Studio)](https://github.com/Subhadip-Talukdar/Employee-Attendance-Analytics-Excel-LookerStudio):** HR analytics dashboard built with Excel data cleaning and interactive Looker Studio reporting.
+
+**Excel & Google Looker Studio**
 - **[Uber Ride Analytics (Excel & Looker Studio)](https://github.com/Subhadip-Talukdar/Uber-Analytics-Excel-LookerStudio):** Trip, demand, and revenue analytics using Excel and Google Looker Studio.
+- **[Employee Attendance Analytics (Excel & Looker Studio)](https://github.com/Subhadip-Talukdar/Employee-Attendance-Analytics-Excel-LookerStudio):** HR analytics dashboard built with Excel data cleaning and interactive Looker Studio reporting.
 - **[Microsoft Excel Projects](https://github.com/Subhadip-Talukdar/Excel-Projects):** Organized collection of Excel data cleaning, PivotTables, formulas, and dashboard projects.
 
 ### 🤖 Machine Learning & NLP Projects
